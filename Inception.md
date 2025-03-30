@@ -9,4 +9,4 @@ Inception
 | [HU05](HU05) | Consultar listado de coleccionistas| Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Jaime Alonso
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Jaime Alonso
 | [HU07](HU07) | Crear un álbum| Como coleccionista quiero agregar un álbum al listado| Camila Guayara
-| HU08 | Asociar tracks con un álbum| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| Camila Guayara
+| [HU08](HU08) | Asociar tracks con un álbum| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| Camila Guayara
