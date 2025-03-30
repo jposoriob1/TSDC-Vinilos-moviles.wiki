@@ -2,7 +2,7 @@ Inception
 
 ### Descripción del Backlog de Producto 🗂️ 
 
-El backlog de producto de la aplicación TSDC Vinyls está compuesto por un conjunto de historias de usuario que representan las funcionalidades necesarias para cumplir con los objetivos de la app. Este backlog se construye y organiza de manera incremental, permitiendo priorizar aquellas funcionalidades que aportan mayor valor al usuario final.
+El backlog de producto de la aplicación TSDC Vinyls está compuesto por un conjunto de historias de usuario que representan las funcionalidades necesarias para cumplir con los objetivos de la app, estas historias de usuario se encuentran detalladas en los ****link de la tabla inferior.**** Este backlog se construye y organiza de manera incremental, permitiendo priorizar aquellas funcionalidades que aportan mayor valor al usuario final.
 
 En cuanto al diseño UI de la aplicación contamos con un _**wireframe**_ inicial para una primera aproximación del producto a entregar en el siguiebte link: [_**WIREFRAME**_](https://www.figma.com/proto/Q4VvTXIiKZ1Piq3TwHOGq1/TSDC?page-id=0%3A1&node-id=7-3073&p=f&viewport=422%2C101%2C0.47&t=vCNQBK6PGwKBiDia-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=7%3A3073&show-proto-sidebar=1)
 
