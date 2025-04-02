@@ -34,6 +34,8 @@ Al final de cada iteración se realizará una coevaluación y retrospectiva del 
 
 ### Semana 2
 
+[Acta semana 2 - video](https://youtu.be/62gOGjDzoVc)
+
 ### Semana 3
 
 ### Semana 4
