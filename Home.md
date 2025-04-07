@@ -5,4 +5,3 @@ Welcome to the TSDC-Vinilos-moviles wiki!
 ### - [Sprint-2](Sprint-2)  
 ### - [Sprint-3](Sprint-3)
 ### - [Reuniones](Reuniones)
-### - [es](Reuniones)
