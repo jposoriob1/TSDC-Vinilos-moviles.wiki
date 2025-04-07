@@ -1,3 +1,7 @@
+### Acuerdo de reuniones
+
+El equipo acordo reunirse los lunes de 9pm-10pm
+
 ### Semana 1 
 
 - [Contrato](https://docs.google.com/document/d/1xCx5Z41hRH1kGh6EZNvEgxRAutIyiiQdj4SohN39e1s/edit?tab=t.0)
