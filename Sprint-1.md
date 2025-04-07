@@ -4,4 +4,7 @@ Link al Milestone del [Sprint 1](https://github.com/jposoriob1/TSDC-Vinilos-movi
 
 Historias de usuario a trabajar:
 
-| a| b|
+| Historia de Usuario | Fecha de Inicio | Fecha Fin |
+|--|--|--|
+|[HU01](HU01)|07/APR/2025|26/APR/2025|
+|[HU02](HU02)|07/APR/2025|26/APR/2025|
