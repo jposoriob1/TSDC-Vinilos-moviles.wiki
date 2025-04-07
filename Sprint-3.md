@@ -1,1 +1,1 @@
-Sprint 3
+Link al Milestone del [Sprint 3](https://github.com/jposoriob1/TSDC-Vinilos-moviles/milestone/3)
