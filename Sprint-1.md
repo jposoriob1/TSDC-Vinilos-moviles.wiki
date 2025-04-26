@@ -9,7 +9,7 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 |[HU01](HU01)|07/APR/2025|26/APR/2025|
 |[HU02](HU02)|07/APR/2025|26/APR/2025|
 
-Estrategia de pruebas para Sprint 1 (En proceso)
+Estrategia de pruebas para Sprint 1
 
 - [Estrategia de pruebas](https://docs.google.com/document/d/1OljuMvni4ryYODtDj4yAaloUgOHqI0wl_wd9o4T_t5c/edit?tab=t.0)
 
