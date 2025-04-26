@@ -1,5 +1,13 @@
-Inception
+# Inception
 
+## Retrospectiva
+
+link miro: [MIRO](https://miro.com/app/board/uXjVIFY0T7I=/?share_link_id=761202396513)
+
+link documento: [DOCUMENTO](https://docs.google.com/presentation/d/1aYWaUFVxUAN-nGJT79eyu7he8rZzGida34AVPROwBz8/edit#slide=id.p)
+
+
+-----------------------------------------
 ### Descripción del Backlog de Producto 🗂️ 
 
 El backlog de producto de la aplicación TSDC Vinyls está compuesto por un conjunto de historias de usuario que representan las funcionalidades necesarias para cumplir con los objetivos de la app, estas historias de usuario se encuentran detalladas en los ****link de la tabla inferior.**** Este backlog se construye y organiza de manera incremental, permitiendo priorizar aquellas funcionalidades que aportan mayor valor al usuario final.
