@@ -21,6 +21,7 @@ Pruebas Manuales
 3. [TestListarAlbums - Positvo](https://youtube.com/shorts/2w7FoQpwf84)
 4. [TestListarAlbums - Negativo](https://youtube.com/shorts/9uU5ceYnOok)
 5. [TestNavegacion - Positivo](https://youtube.com/shorts/a9L8oxBkl-Q)
+6. [TestNavegacionHome](https://youtube.com/shorts/bFxCrpATWus)
 
 ## Arquitectura
 
