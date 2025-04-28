@@ -13,6 +13,15 @@ Estrategia de pruebas para Sprint 1
 
 - [Estrategia de pruebas](https://docs.google.com/document/d/1OljuMvni4ryYODtDj4yAaloUgOHqI0wl_wd9o4T_t5c/edit?tab=t.0)
 
+
+Pruebas Manuales
+
+1. [TestDetallealbum - Positvo](https://youtube.com/shorts/zbdofJ7H5Sw)
+2. [TestDetallealbum - Negatico](https://youtube.com/shorts/mwW5opnXMLk)
+3. [TestListarAlbums - Positvo](https://youtube.com/shorts/2w7FoQpwf84)
+4. [TestListarAlbums - Negativo](https://youtube.com/shorts/9uU5ceYnOok)
+5. [TestNavegacion - Positivo](https://youtube.com/shorts/a9L8oxBkl-Q)
+
 ## Arquitectura
 
 ### Diagrama de arquitectura
