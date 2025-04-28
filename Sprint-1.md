@@ -23,6 +23,12 @@ Pruebas Manuales
 5. [TestNavegacion - Positivo](https://youtube.com/shorts/a9L8oxBkl-Q)
 6. [TestNavegacionHome](https://youtube.com/shorts/bFxCrpATWus)
 
+### Retrospectiva Iception
+
+- [link miro](https://miro.com/app/board/uXjVIFY0T7I=/?share_link_id=761202396513)
+
+- [link documento](https://docs.google.com/presentation/d/1aYWaUFVxUAN-nGJT79eyu7he8rZzGida34AVPROwBz8/edit#slide=id.p)
+
 ## Arquitectura
 
 ### Diagrama de arquitectura
