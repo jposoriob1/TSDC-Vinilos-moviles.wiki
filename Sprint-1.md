@@ -29,6 +29,10 @@ Pruebas Manuales
 
 - [link documento](https://docs.google.com/presentation/d/1aYWaUFVxUAN-nGJT79eyu7he8rZzGida34AVPROwBz8/edit#slide=id.p)
 
+### Reunion semana 4
+
+- [link video semana 4](https://www.youtube.com/watch?v=5qImunzbMFM)
+
 ## Arquitectura
 
 ### Diagrama de arquitectura
