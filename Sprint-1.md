@@ -1,5 +1,12 @@
 ## Sprint 1
 
+### Retrospectiva
+
+Miro : [miro](https://miro.com/app/board/uXjVI6Mppt4=/)
+Presentación: [Presentación](https://docs.google.com/presentation/d/11kxX3WeYxBnCkaxOK8rkkWeUahQo600be7PLSNqvSiA/edit#slide=id.g2d99481372d_0_66)
+-----------------------------------------------------
+
+
 Link al Milestone del [Sprint 1](https://github.com/jposoriob1/TSDC-Vinilos-moviles/milestone/1)
 
 Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver UX/UI:
