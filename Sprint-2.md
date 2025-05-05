@@ -6,4 +6,4 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 |--|--|--|
 |[HU03](HU03)|28/APR/2025|10/MAY/2025|
 |[HU04](HU04)|28/APR/2025|10/MAY/2025|
-|[HU04](HU05)|28/APR/2025|10/MAY/2025|
+|[HU05](HU05)|28/APR/2025|10/MAY/2025|
