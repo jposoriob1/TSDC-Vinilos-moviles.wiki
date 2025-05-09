@@ -52,3 +52,7 @@ Al final de cada iteración se realizará una coevaluación y retrospectiva del 
 
 [Acta semana 5 - video](https://youtu.be/TJrDUPnZBZo)
 
+### Semana 6
+
+[Acta semana 6 - video](https://youtu.be/-GpToYsoNWQ)
+
