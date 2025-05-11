@@ -7,3 +7,102 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 |[HU03](HU03)|28/APR/2025|10/MAY/2025|
 |[HU04](HU04)|28/APR/2025|10/MAY/2025|
 |[HU05](HU05)|28/APR/2025|10/MAY/2025|
+
+
+# Sprint 2 
+
+---
+
+## 1. Retrospectiva de la sprint 1
+
+[Retorspectiva sprint 1](https://docs.google.com/presentation/d/11kxX3WeYxBnCkaxOK8rkkWeUahQo600be7PLSNqvSiA/edit#slide=id.g2d99481372d_0_66)
+
+## 2. Burndown Chart
+
+![burndown](ruta/a/burndown_chart.png)
+
+Explicación:  
+La velocidad de trabajo se mantuvo estable, con un pico de avance en los días [X-Y]. Las tareas pendientes se redistribuyeron al Sprint 2.
+
+---
+
+## 3. Diseño Arquitectónico
+
+- Se mantiene la arquitectura **MVVM + Repository + Service Adapter**
+
+### Diagrama de arquitectura
+
+![image](https://github.com/user-attachments/assets/03ceb643-d1d3-4b65-b38d-5a5f543be18a)
+
+### Diagrama de contexto
+
+![image](https://github.com/user-attachments/assets/715ab792-783b-42dd-94fa-2ccd49694970)
+
+### Modelo de datos
+
+![image](https://github.com/user-attachments/assets/a893592e-8064-43f4-b178-6838b86a5b46)
+
+### GUI
+
+[link a mockup](https://www.figma.com/proto/Q4VvTXIiKZ1Piq3TwHOGq1/TSDC?page-id=0%3A1&node-id=7-3073&p=f&viewport=422%2C101%2C0.47&t=vCNQBK6PGwKBiDia-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=7%3A3073&show-proto-sidebar=1)
+
+![image](https://github.com/user-attachments/assets/1144a6ea-6647-4e1f-bb86-aa96734005e3)
+
+
+---
+
+## 4. Estrategia de Pruebas
+
+- Tipos de pruebas realizadas:
+  - 🧪 Pruebas de UI con Espresso
+  - 🧪 Pruebas E2E con Kraken *(si aplica)*
+  - 🧪 Pruebas exploratorias en dispositivos físicos
+
+- Criterios de aceptación cubiertos para HU01–HU05
+- Cobertura de pruebas: [XX]%
+- Herramientas: Android Studio, JUnit, Espresso
+
+Ubicación de artefactos: `docs/pruebas/`
+
+---
+
+## 5. Optimización de Desempeño
+
+✅ Ver archivo [`sprint2_desempeno.md`](./sprint2_desempeno.md)
+
+- Corrutinas para evitar ANRs
+- `suspend` en repositorios y servicios
+- Uso de `SparseArray` para cachear listas y objetos por ID
+- Reducción de llamadas a red innecesarias
+
+---
+
+## 6. Perfilamiento en dispositivos reales
+
+- 📱 Dispositivos utilizados:
+
+
+- 📊 Herramientas: Android Profiler
+
+- 🧠 Resultados:
+
+Ubicación: `docs/iteracion2/perfilamiento/`
+
+---
+
+## 7. Estado de las historias de usuario
+
+- HU01: ✅ Finalizada
+- HU02: ✅ Finalizada
+- HU03: ✅ Finalizada
+- HU04: ✅ Finalizada
+- HU05: ✅ Finalizada
+
+---
+
+## 8. Bitácora y evidencia de reuniones
+
+[Reuniones](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Reuniones)
+
+---
+
