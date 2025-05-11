@@ -91,9 +91,21 @@ Ubicación de artefactos: `docs/pruebas/`
 
 
 
+
 ---
 
-## 7. Estado de las historias de usuario
+## 7. Analsis Code inspector Lint
+
+![image](https://github.com/user-attachments/assets/95d6af1c-887e-449c-8256-a60cb6116518)
+
+Se hace análisis y encontramos un error, se corrige
+
+
+---
+
+---
+
+## 8. Estado de las historias de usuario
 
 - HU01: ✅ Finalizada
 - HU02: ✅ Finalizada
