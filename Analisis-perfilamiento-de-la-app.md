@@ -1,0 +1,60 @@
+Huawei LYA L09
+
+Track Memory Consumption - Antes de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/491ebca5-f5fe-41b1-9c5a-8a30633b3d5f)
+
+Track Memory Consumption - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/35fee261-7c0f-47fe-9c32-62479b89b7e3)
+
+Find CPU Hotspots - Antes de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/8e3b25ec-5170-4f1c-90fa-1d48754097a7)
+
+Find CPU Hotspots - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/5df9abe7-8d37-4323-82da-bdba21bc24c5)
+
+
+Network - antes de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/9a5d765a-02e5-488c-8f3b-256dc711e091)
+
+Network - Después de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/a0e751bd-b2b8-4ad3-b308-95015561066a)
+
+
+Motorola moto g84 5G
+
+Track Memory Consumption - Antes de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/f642f0b2-9489-4f9f-a472-e9e08dd09cd5)
+
+Track Memory Consumption - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/717aa1c2-58f3-4fdf-b6c5-e78d622ebc06)
+
+
+Find CPU Hotspots - antes de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/bbd6244c-7ebe-4ec2-817e-b9b3a07a28b3)
+
+Find CPU Hotspots - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/a0fbbde3-4561-44ea-8583-2ab50527f039)
+
+
+Network - antes de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/eddbceb1-b06d-4c17-ac8b-4864dbf0ae0d)
+
+Network - Después de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/84c2d688-a5f7-4ebf-84c2-d9613534ef79)
+
+
+
+
+
