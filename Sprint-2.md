@@ -99,6 +99,7 @@ Ubicación de artefactos: `docs/pruebas/`
 ![image](https://github.com/user-attachments/assets/95d6af1c-887e-449c-8256-a60cb6116518)
 
 Se hace análisis y encontramos un error, se corrige
+![image](https://github.com/user-attachments/assets/7cbfbe54-a9c4-4e9c-a491-080fd5b07dca)
 
 
 ---
