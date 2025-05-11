@@ -77,13 +77,19 @@ Ubicación de artefactos: `docs/pruebas/`
 ## 6. Perfilamiento en dispositivos reales
 
 - 📱 Dispositivos utilizados:
+   
+   -Huawei LYA L09
+
+   -Motorola moto g84 5G
+
+   -Xiaomi 23090RA98G
 
 
 - 📊 Herramientas: Android Profiler
 
-- 🧠 Resultados:
+- 🧠 Resultados: [Anáisis Perfilamiento](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Analisis-perfilamiento-de-la-app)
 
-Ubicación: `docs/iteracion2/perfilamiento/`
+
 
 ---
 
