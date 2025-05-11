@@ -16,10 +16,10 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 
 ## 2. Burndown Chart
 
-![burndown](ruta/a/burndown_chart.png)
+![image](https://github.com/user-attachments/assets/d810e82c-65e0-4d16-83a0-5fc61d97c8e7)
 
 Explicación:  
-La velocidad de trabajo se mantuvo estable, con un pico de avance en los días [X-Y]. Las tareas pendientes se redistribuyeron al Sprint 2.
+La velocidad de trabajo se mantuvo estable, con un pico de avance en los días 22-27 de abril, este gráfico nos muestra cuando fueron cerradas las tareas por lo que en los días previos al 22 de abril que ya habia comenzado el print, las tareas ya estaban creadas y en desarrollo. 
 
 ---
 
