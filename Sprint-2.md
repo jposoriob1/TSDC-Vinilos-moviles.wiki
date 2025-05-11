@@ -9,9 +9,6 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 |[HU05](HU05)|28/APR/2025|10/MAY/2025|
 
 
-# Sprint 2 
-
----
 
 ## 1. Retrospectiva de la sprint 1
 
