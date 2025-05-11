@@ -64,6 +64,11 @@ Find CPU Hotspots - Antes de micro-optimizaciones
 
 ![image](https://github.com/user-attachments/assets/fafd6c6b-7dcd-4968-80d5-e87765fbcb40)
 
+Network - antes de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/bc7b9a06-9622-40c5-bd27-454f3f0161cb)
+
+
 
 
 
