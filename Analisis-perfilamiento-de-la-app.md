@@ -60,13 +60,29 @@ Track Memory Consumption - Antes de micro-optimizaciones
 
 ![image](https://github.com/user-attachments/assets/b4706c64-1083-41b6-b639-b39b69d618b0)
 
+Track Memory Consumption - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/b6399cf6-7ad3-4bf4-84e6-eb505c98e0b3)
+
 Find CPU Hotspots - Antes de micro-optimizaciones
 
 ![image](https://github.com/user-attachments/assets/fafd6c6b-7dcd-4968-80d5-e87765fbcb40)
 
+Find CPU Hotspots - Después de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/82b66345-2272-4ca5-9677-1a2d2420c234)
+
 Network - antes de micro-optimizaciones (api desplegada en nube)
 
 ![image](https://github.com/user-attachments/assets/bc7b9a06-9622-40c5-bd27-454f3f0161cb)
+
+Network - Después de micro-optimizaciones (api desplegada en nube)
+
+![image](https://github.com/user-attachments/assets/09316026-2518-4bf7-801a-97735009d6ec)
+
+
+
+
 
 
 
