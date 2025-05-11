@@ -54,11 +54,16 @@ Network - Después de micro-optimizaciones (api desplegada en nube)
 
 ![image](https://github.com/user-attachments/assets/84c2d688-a5f7-4ebf-84c2-d9613534ef79)
 
-Samsumg Xiaomi 23090RA98G
+Xiaomi 23090RA98G
 
 Track Memory Consumption - Antes de micro-optimizaciones
 
 ![image](https://github.com/user-attachments/assets/b4706c64-1083-41b6-b639-b39b69d618b0)
+
+Find CPU Hotspots - Antes de micro-optimizaciones
+
+![image](https://github.com/user-attachments/assets/fafd6c6b-7dcd-4968-80d5-e87765fbcb40)
+
 
 
 
