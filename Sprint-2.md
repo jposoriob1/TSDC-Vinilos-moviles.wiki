@@ -65,7 +65,7 @@ Ubicación de artefactos: `docs/pruebas/`
 
 ## 5. Optimización de Desempeño
 
-✅ Ver archivo [`sprint2_desempeno.md`](./sprint2_desempeno.md)
+✅ [Ver archivo](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Optimizaci%C3%B3n-de-Desempe%C3%B1o-%E2%80%90-Sprint-2)
 
 - Corrutinas para evitar ANRs
 - `suspend` en repositorios y servicios
