@@ -52,7 +52,6 @@ La velocidad de trabajo se mantuvo estable, con un pico de avance en los días 2
 
 [Link a documento](https://docs.google.com/document/d/1oG3HrGnqKcTHU9Y75IcA4Pk4rXeiQBVk4x2BiZt4ALc/edit?usp=sharing)
 
-Ubicación de artefactos: `docs/pruebas/`
 
 ---
 
