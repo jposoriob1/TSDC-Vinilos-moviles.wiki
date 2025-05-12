@@ -14,7 +14,7 @@ Historias de usuario a trabajar dentro de las Historias de Usuario se puede ver 
 
 [Retorspectiva sprint 1](https://docs.google.com/presentation/d/11kxX3WeYxBnCkaxOK8rkkWeUahQo600be7PLSNqvSiA/edit#slide=id.g2d99481372d_0_66)
 
-## 2. Burndown Chart
+## 2. Burndown Chart Sprint 1
 
 ![image](https://github.com/user-attachments/assets/d810e82c-65e0-4d16-83a0-5fc61d97c8e7)
 
