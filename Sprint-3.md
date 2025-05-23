@@ -72,7 +72,11 @@ En desarrollo
 ## 7. Analsis Code inspector Lint
 En desarrollo
 
-## 8. Estado de las historias de usuario
+## 8. Reporte del análisis de accesibilidad de la app 
+
+
+
+## 9. Estado de las historias de usuario
 
 - HU01: ✅ Finalizada
 - HU02: ✅ Finalizada
@@ -85,7 +89,7 @@ En desarrollo
 
 ---
 
-## 8. Bitácora y evidencia de reuniones
+## 10. Bitácora y evidencia de reuniones
 
 [Reuniones](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Reuniones)
 
