@@ -74,7 +74,7 @@ En desarrollo
 
 ## 8. Reporte del análisis de accesibilidad de la app 
 
-
+[Reporte accesibilidad](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Reporte-del-an%C3%A1lisis-de-accesibilidad-de-la-app)
 
 ## 9. Estado de las historias de usuario
 
