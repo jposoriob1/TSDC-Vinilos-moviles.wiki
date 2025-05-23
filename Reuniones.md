@@ -60,3 +60,7 @@ Al final de cada iteración se realizará una coevaluación y retrospectiva del 
 
 [Acta semana 7 - video](https://youtu.be/yFuZYXjRXP0)
 
+
+### Semana 8
+
+[Acta semana 8 - video](https://youtu.be/p83UozLxrbA)
