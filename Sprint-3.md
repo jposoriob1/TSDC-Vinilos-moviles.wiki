@@ -56,7 +56,16 @@ La velocidad de trabajo se mantuvo estable con respecto al sprint anterior, con 
 
 ## 5. Optimización de Desempeño
 
-En desarrollo
+✅ [Ver archivo](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Optimizaci%C3%B3n-de-Desempe%C3%B1o-%E2%80%90-Sprint-3)
+
+- Corrutinas para evitar ANRs
+- `suspend` en repositorios y servicios
+- Uso de `SparseArray` para cachear listas y objetos por ID
+- Reducción de llamadas a red innecesarias
+- Persistencia local Room como fallback de datos en caso de falta de red
+- Inyección manual uso explícito de DAOs en Activity para evitar inyección automática
+
+
 
 ---
 
