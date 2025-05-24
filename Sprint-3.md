@@ -82,7 +82,7 @@ La velocidad de trabajo se mantuvo estable con respecto al sprint anterior, con 
 
 - 📊 Herramientas: Android Profiler
 
-- 🧠 Resultados: [Anáisis Perfilamiento](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Analisis-perfilamiento-de-la-app-%E2%80%90-sprint-3)
+- 🧠 Resultados: [Anáisis Perfilamiento](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Analisis-perfilamiento-de-la-app-Sprint-3)
 
 
 
