@@ -16,6 +16,35 @@ La incorporación de Room no solo mejora la experiencia de usuario en condicione
 Estas optimizaciones, aunque pequeñas en su implementación individual, tienen un impacto acumulativo significativo en el desempeño general de la aplicación. En conjunto, fortalecen la escalabilidad del sistema y sientan las bases para un comportamiento más fluido, confiable y adaptable a futuros cambios.
 
 
+# Motorola moto g84 5G
+
+### Track Memory Consumption - Antes de micro-optimizaciones(rutina crear Album)
+
+![image](https://github.com/user-attachments/assets/b711e581-54ba-4b9b-ac56-8353d48fe19a)
+
+### Track Memory Consumption - Antes de micro-optimizaciones( resto de la app)
+
+![image](https://github.com/user-attachments/assets/eaf02759-b5ad-4fc4-af97-dde7f7b25bff)
+
+
+### Find CPU Hotspots - Antes de micro-optimizaciones(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/94541c39-6367-423d-8b52-bc39711e09e6)
+
+
+### Find CPU Hotspots - Antes de micro-optimizaciones(resto de la app)
+
+![image](https://github.com/user-attachments/assets/eb4f1f11-2bc6-4965-88a5-1a26e2ed6712)
+
+### Network - antes de micro-optimizaciones (api desplegada en nube)(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/8f7e9dd0-322a-405a-8091-2095f411dbea)
+
+### Network - antes de micro-optimizaciones (api desplegada en nube)(resto de la app)
+
+![image](https://github.com/user-attachments/assets/db9d29a0-01ff-4800-b399-9e2e83b35e49)
+
+
 
 # Samsung SM-A057M
 
