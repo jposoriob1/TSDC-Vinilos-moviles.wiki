@@ -79,26 +79,51 @@ Estas optimizaciones, aunque pequeñas en su implementación individual, tienen 
 
 ![image](https://github.com/user-attachments/assets/64a23b8a-5e93-4d16-a11e-d7c0e1a39474)
 
+### Track Memory Consumption - Después de micro-optimizaciones(rutina crear Album)
+
+![image](https://github.com/user-attachments/assets/28b77642-fd1b-47e8-87c9-9aa59b75526e)
+
 ### Track Memory Consumption - Antes de micro-optimizaciones( resto de la app)
 
 ![image](https://github.com/user-attachments/assets/5eb006dd-04f4-4755-9c52-304bf02203c6)
+
+### Track Memory Consumption - Después de micro-optimizaciones( resto de la app)
+
+![image](https://github.com/user-attachments/assets/f4c6cd81-de0a-4c14-9622-db5429067ab2)
 
 ### Find CPU Hotspots - Antes de micro-optimizaciones(rutina crear album)
 
 ![image](https://github.com/user-attachments/assets/cda3fead-b091-4e36-94c4-703a8d7d31c8)
 
+### Find CPU Hotspots - Después de micro-optimizaciones(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/dc5f12a0-6820-405d-8b15-d0f88fe8aab7)
+
 ### Find CPU Hotspots - Antes de micro-optimizaciones(resto de la app)
 
 ![image](https://github.com/user-attachments/assets/4d192fb8-f61a-4e5d-9c66-1f8adaf3175f)
+
+### Find CPU Hotspots - Después de micro-optimizaciones(resto de la app)
+
+![image](https://github.com/user-attachments/assets/8f2d4acd-076f-467f-be64-2c170dc6455f)
+
+
 
 ### Network - antes de micro-optimizaciones (api desplegada en nube)(rutina crear album)
 
 ![image](https://github.com/user-attachments/assets/619851d8-9d83-4462-b38c-3f21baf6cedd)
 
+### Network - Después de micro-optimizaciones (api desplegada en nube)(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/add6e795-e1b1-4fa9-8b8c-b9dacfd13fc1)
+
 ### Network - antes de micro-optimizaciones (api desplegada en nube)(resto de la app)
 
 ![image](https://github.com/user-attachments/assets/ae4c7ca7-0865-4279-9d76-87ae297dedd2)
 
+### Network - Después de micro-optimizaciones (api desplegada en nube)(resto de la app)
+
+![image](https://github.com/user-attachments/assets/f6a0ea8e-0b14-4382-b5c8-ee642cb7042b)
 
 
 # Xiaomi 23090RA98G
