@@ -17,10 +17,14 @@
 
 ### Find CPU Hotspots - Después de micro-optimizaciones(resto de la app)
 
-
+![image](https://github.com/user-attachments/assets/8bb7e946-0ee5-46bb-91f1-1ea360030007)
 
 ### Network - Después de micro-optimizaciones (api desplegada en nube)(rutina crear album)
 
+![image](https://github.com/user-attachments/assets/611e5d41-b4c9-43a2-bb89-dbeb24e323d9)
+
 
 ### Network - Después de micro-optimizaciones (api desplegada en nube)(resto de la app)
+
+![image](https://github.com/user-attachments/assets/5fca7e7f-5dbf-44cc-a89b-8e176d2f1f96)
 
