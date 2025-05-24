@@ -71,7 +71,19 @@ La velocidad de trabajo se mantuvo estable con respecto al sprint anterior, con 
 
 ## 6. Perfilamiento en dispositivos reales
 
-En desarrollo
+- 📱 Dispositivos utilizados:
+   
+   -Huawei LYA L09
+
+   -Motorola moto g84 5G
+
+   -Xiaomi 23090RA98G
+
+
+- 📊 Herramientas: Android Profiler
+
+- 🧠 Resultados: [Anáisis Perfilamiento](https://github.com/jposoriob1/TSDC-Vinilos-moviles/wiki/Analisis-perfilamiento-de-la-app-%E2%80%90-sprint-3)
+
 
 
 
