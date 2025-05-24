@@ -1,3 +1,11 @@
+# Samsung SM-A057M
+### Track Memory Consumption - Antes de micro-optimizaciones(rutina crear Album)
+
+![image](https://github.com/user-attachments/assets/64a23b8a-5e93-4d16-a11e-d7c0e1a39474)
+
+### Track Memory Consumption - Antes de micro-optimizaciones( resto de la app)
+
+![image](https://github.com/user-attachments/assets/5eb006dd-04f4-4755-9c52-304bf02203c6)
 
 # Xiaomi 23090RA98G
 
