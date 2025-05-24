@@ -11,6 +11,7 @@
 
 ### Find CPU Hotspots - Antes de micro-optimizaciones(resto de la app)
 
-
+![image](https://github.com/user-attachments/assets/5cd8655c-6ca4-43b9-95e4-84de4f64544f)
 
 ### Network - antes de micro-optimizaciones (api desplegada en nube)
+
