@@ -1,5 +1,5 @@
 
-# Motorola moto g84 5G
+# Xiaomi 23090RA98G
 
 ### Track Memory Consumption - Antes de micro-optimizaciones(rutina crear Album)
 
