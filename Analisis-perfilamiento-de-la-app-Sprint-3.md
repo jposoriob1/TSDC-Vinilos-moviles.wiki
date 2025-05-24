@@ -22,27 +22,54 @@ Estas optimizaciones, aunque pequeñas en su implementación individual, tienen 
 
 ![image](https://github.com/user-attachments/assets/b711e581-54ba-4b9b-ac56-8353d48fe19a)
 
+### Track Memory Consumption - Después de micro-optimizaciones(rutina crear Album)
+
+![image](https://github.com/user-attachments/assets/02c46eb1-ce4c-47fb-b616-5ce757224edc)
+
 ### Track Memory Consumption - Antes de micro-optimizaciones( resto de la app)
 
 ![image](https://github.com/user-attachments/assets/eaf02759-b5ad-4fc4-af97-dde7f7b25bff)
+
+### Track Memory Consumption - Después de micro-optimizaciones( resto de la app)
+
+![image](https://github.com/user-attachments/assets/a18e20a9-9275-4f87-9289-91ff91a88b61)
+
 
 
 ### Find CPU Hotspots - Antes de micro-optimizaciones(rutina crear album)
 
 ![image](https://github.com/user-attachments/assets/94541c39-6367-423d-8b52-bc39711e09e6)
 
+### Find CPU Hotspots - Después de micro-optimizaciones(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/aa90afbb-c75c-41db-8581-0c6c5049d007)
 
 ### Find CPU Hotspots - Antes de micro-optimizaciones(resto de la app)
 
 ![image](https://github.com/user-attachments/assets/eb4f1f11-2bc6-4965-88a5-1a26e2ed6712)
 
+### Find CPU Hotspots - Después de micro-optimizaciones(resto de la app)
+
+![image](https://github.com/user-attachments/assets/8da7d23b-6d0c-4436-9936-d822c3c6cbc1)
+
+
 ### Network - antes de micro-optimizaciones (api desplegada en nube)(rutina crear album)
 
 ![image](https://github.com/user-attachments/assets/8f7e9dd0-322a-405a-8091-2095f411dbea)
 
+### Network - Después de micro-optimizaciones (api desplegada en nube)(rutina crear album)
+
+![image](https://github.com/user-attachments/assets/fc99b6cf-45da-45de-8533-5e8097743c0f)
+
+
 ### Network - antes de micro-optimizaciones (api desplegada en nube)(resto de la app)
 
 ![image](https://github.com/user-attachments/assets/db9d29a0-01ff-4800-b399-9e2e83b35e49)
+
+### Network - Despues de micro-optimizaciones (api desplegada en nube)(resto de la app)
+
+![image](https://github.com/user-attachments/assets/b2ee914f-22c3-40d4-9a83-5879767ed894)
+
 
 
 
