@@ -1,12 +1,12 @@
 
 # Xiaomi 23090RA98G
 
-### Track Memory Consumption - Antes de micro-optimizaciones(rutina crear Album)
+### Track Memory Consumption - Después de micro-optimizaciones(rutina crear Album)
 
 ![image](https://github.com/user-attachments/assets/1ee07e95-eeae-4f24-91a6-9bc7cabf1cff)
 
 
-### Track Memory Consumption - Antes de micro-optimizaciones( resto de la app)
+### Track Memory Consumption - Después de micro-optimizaciones( resto de la app)
 
 ![image](https://github.com/user-attachments/assets/dd9a541d-22b5-481c-9c09-429d9ccff66f)
 
