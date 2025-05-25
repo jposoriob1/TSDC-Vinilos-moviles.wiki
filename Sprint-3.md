@@ -105,9 +105,9 @@ La velocidad de trabajo se mantuvo estable con respecto al sprint anterior, con 
 - HU03: ✅ Finalizada
 - HU04: ✅ Finalizada
 - HU05: ✅ Finalizada
-- HU06: EN DESARROLLO
-- HU07: EN DESARROLLO
-- HU08: EN DESARROLLO
+- HU06: ✅ Finalizada
+- HU07: ✅ Finalizada
+- HU08: ✅ Finalizada
 
 ---
 
